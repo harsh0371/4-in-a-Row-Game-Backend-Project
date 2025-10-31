@@ -1,0 +1,9 @@
+{
+	"compilerOptions": {
+		"checkJs": true,
+		"module": "es2022",
+		"moduleResolution": "node",
+		"strict": true,
+		"target": "es2022"
+	}
+}
